@@ -1,7 +1,7 @@
 {
 	"name": "@crazygl/hero-caustic-pool",
-	"version": "0.1.0",
-	"description": "Caustic Pool Light — animated caustic patterns refracted through a wavy water surface.",
+	"version": "0.1.1",
+	"description": "Caustic Pool Light — Light dancing at the bottom of a swimming pool — animated caustic networks refracted through gentle surface waves, FBM-warped so the pattern never repeats. A customizable CrazyGL animated hero section — WebGL, React, drop-in.",
 	"type": "module",
 	"main": "./dist/index.js",
 	"module": "./dist/index.js",
@@ -21,7 +21,7 @@
 		"LICENSE"
 	],
 	"dependencies": {
-		"@crazygl/core": "^0.1.0"
+		"@crazygl/core": "^0.1.1"
 	},
 	"peerDependencies": {
 		"react": ">=18",
@@ -36,5 +36,30 @@
 	},
 	"publishConfig": {
 		"access": "public"
+	},
+	"keywords": [
+		"caustics",
+		"water",
+		"underwater",
+		"animated",
+		"pool",
+		"premium",
+		"caustic-pool",
+		"crazygl",
+		"hero",
+		"hero-section",
+		"webgl",
+		"react",
+		"animation",
+		"ui",
+		"landing-page",
+		"interactive",
+		"frontend",
+		"component",
+		"canvas",
+		"three"
+	],
+	"bugs": {
+		"url": "https://github.com/crazygl-com/hero-caustic-pool/issues"
 	}
 }
